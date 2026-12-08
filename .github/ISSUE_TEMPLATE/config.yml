@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Flaming Chicken Discussions & Member Support
+    url: https://github.com/Flaming-Chicken/Meta/discussions
+    about: Ask onboarding questions, share RFCs, or discuss cross-repo topics in Meta
