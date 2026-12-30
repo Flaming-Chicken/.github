@@ -4,17 +4,14 @@ Collaborative engineering workspace for Spodeian projects.
 
 ## Repositories
 
-### Public Projects (Upstream on Spodeian)
+### Public Projects (on Spodeian)
 
-These repositories mirror `Spodeian/*`. Open issues and pull requests directly on the upstream `Spodeian` repository:
+Open issues and pull requests on the `Spodeian` repository:
 
-| Project | Fork | Upstream (Issues & PRs) |
-|---|---|---|
-| `spodeian-core` | [Flaming-Chicken/spodeian-core](https://github.com/Flaming-Chicken/spodeian-core) | [Spodeian/spodeian-core](https://github.com/Spodeian/spodeian-core) |
-| `efficient-egui-template` | [Flaming-Chicken/efficient-egui-template](https://github.com/Flaming-Chicken/efficient-egui-template) | [Spodeian/efficient-egui-template](https://github.com/Spodeian/efficient-egui-template) |
-| `efficient-leptos-template` | [Flaming-Chicken/efficient-leptos-template](https://github.com/Flaming-Chicken/efficient-leptos-template) | [Spodeian/efficient-leptos-template](https://github.com/Spodeian/efficient-leptos-template) |
-
-> **Note:** [`efficient-leptos-edge-template`](https://github.com/Flaming-Chicken/efficient-leptos-edge-template) is **archived** and replaced by `efficient-leptos-template` edge mode (`cargo generate ... -d include_tauri_desktop=false`).
+| Project | Repository (issues and PRs) |
+|---|---|
+| `efficient-egui-template` | [Spodeian/efficient-egui-template](https://github.com/Spodeian/efficient-egui-template) |
+| `efficient-leptos-template` | [Spodeian/efficient-leptos-template](https://github.com/Spodeian/efficient-leptos-template) |
 
 ### Private / Member Projects (Collaborate in Flaming Chicken)
 

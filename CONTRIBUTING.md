@@ -4,7 +4,7 @@ Thank you for contributing to Flaming Chicken projects!
 
 ## Where to Open Issues & Pull Requests
 
-- **Public projects** (`spodeian-core`, `efficient-egui-template`, `efficient-leptos-template`):
+- **Public projects** (`efficient-egui-template`, `efficient-leptos-template`):
   Open issues and pull requests upstream on [`github.com/Spodeian`](https://github.com/Spodeian).
 - **Private / member projects** (`RainAI`, `algebra-engine`, `Risky-Business`):
   Upstream `Spodeian` repos are private, so open issues and pull requests directly in the corresponding `Flaming-Chicken` repository.
